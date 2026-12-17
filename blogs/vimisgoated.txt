@@ -1,0 +1,21 @@
+I have used a lot of text editors. I have used VSCode, VSCodium, Zed, Nano,
+Notepad++, Sublime, and even Neovim. But none of them came close to the
+feeling I get using Vim. It feels like C, where you have to write everything
+from scratch and nothing is handed to you. I feel like the world doesn't have
+or allow for the feeling of simplicity. Vim feels like its YOUR editor as
+well. Every vim user has their own configuration for it. There is no Nvchad or
+lazyvim. You are the one who configures it. It also has a lot of keybindings for
+doing tasks quickly. For instance, if I wanted to replace VSCode with the word
+"cranberry", I would type "%s/VSCode/cranberry/g". Then it would instantly be
+replaced. I also can shoot myself up and down lines very quickly by first
+typing the amount of lines I'd like to travel (5), and then pressing either
+j(down) or k(up). And this is just a text editor, this thing is preinstalled
+on every distribution. Meanwhile with vscode you need to get all your
+extensions set up and the right theme and all this other bullshit like
+configuring clangd's extension to point towards your gcc install and then
+fighting with vscode over writing to a readonly settings file and then when
+you finally set clangd up it needs you to keep adding libraries to its path
+and it keeps acting like a little baby. Meanwhile vim just shuts the fuck up.
+I made this whole shitty website while writing in Vim, and it forced me to
+think about each and everything I typed. There is a learning curve but once
+you get past it you just start soaring with this thing.
