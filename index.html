@@ -4,8 +4,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <style>
-
     .article-container {
       display:flex;
       flex-direction: column;
@@ -50,6 +50,12 @@
       width: 100%;
       padding: 5px; 
     }
+      
+    button {
+      border-radius: 10px;
+      background-color: #333;
+      color: #FFFFFF;
+    }
 
     .background {
       display: grid;
@@ -66,6 +72,56 @@
     .header a:visited {
       color: #FFFFFF;
     }
+
+    /* Tablet */
+    @media (max-width: 768px) {
+      #blog-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    /* Mobile */
+    @media (max-width: 600px) {
+      body {
+        margin: 0;
+      }
+
+      .header {
+        margin-left: 12px;
+        margin-right: 12px;
+      }
+
+      .background {
+        margin: 12px;
+        padding: 12px;
+      }
+
+      #blog-grid {
+        grid-template-columns: 1fr;
+        gap: 12px;
+      }
+
+      #blog-grid button {
+        padding: 14px;
+        font-size: 1rem;
+      }
+
+      .article-container {
+        margin: 12px;
+      }
+
+      .article-container h2 {
+        margin-left: 12px;
+        margin-right: 12px;
+      }
+
+      .article-container article {
+        margin: 10px 0;
+        padding: 18px;
+        overflow-wrap: break-word;
+      }
+    }
+
   </style>
 
   <script defer src="./src/ReadBlogs.js"></script>
