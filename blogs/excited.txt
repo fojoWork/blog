@@ -1,0 +1,1 @@
+I managed to finish my blog site. I did it all while using just vim and my big brain. I am very proud of myself at the moment. Finally a project I can maintain properly.
