@@ -6,26 +6,37 @@ const blogGrid = document.getElementById("blog-grid");
   //RawJsonData is our full list of blogs - "Name": /path/to/blog
   
   for (const [name, path] of Object.entries(RawJsonData)) {
+    // Declarations
     const output = document.createElement("div");
     const header = document.createElement("button");
+    const preview = document.createElement("p");
+
     console.log(`Read json item - ${name}: ${path}]`); 
+
+    // Assignments
+    const text = await fetch(path)
+      .then((r) => (r.ok ? r.text() : null))
+      .catch(() => null);
+
+    const clean = (text ?? "").trim().replace(/\s+/g, " ");
+    preview.textContent = clean.length > 120 ? `${clean.slice(0, 120).trimEnd()}...` : clean;
+    
     header.textContent = name;
     header.onclick = () => {
       document.body.replaceChildren(); // Clears entire html page
-      NabBlog(name, path);
+      NabBlog(name, text);
     }
+
+    // Rendering
     output.appendChild(header);
+    output.appendChild(preview);
     blogGrid.appendChild(output);
   }
 
 })();
 
-async function NabBlog(name, path) {
+async function NabBlog(name, text) {
   try {
-    const text = await fetch(path).then((r) => {
-      if(!r.ok) return null;
-      return r.text();
-    }).catch(() => null);
     if (!text) return;
     const backButton = Object.assign(document.createElement("button"), {
       textContent: "Back to Homepage",
@@ -33,15 +44,15 @@ async function NabBlog(name, path) {
         window.location.href = "index.html";
       },
     });
-    //declared elements
+    // Declarations
     const container = document.createElement("div");
     const page = document.createElement("article");
     const title = document.createElement("h2");
-    //value assignment
+    // Assignments
     title.textContent = name;
     container.className = "article-container";
     page.textContent = text; //fills article with text
-    //Appends
+    // Rendering
     container.append(backButton, title, page);
     document.body.append(container); 
   } finally {

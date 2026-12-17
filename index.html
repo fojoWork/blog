@@ -17,6 +17,22 @@
       margin-left: 30px; /* Matches article margin so they align. Plus a few pixels */
       margin-right: 30px; /* Matches article margin so they align. Plus a few pixels */
     }
+    body:has(.article-container article) {
+      display: block;
+      min-height: 0;
+    }
+
+    button {
+      display: inline;
+      padding: 0;
+      border: 0;
+      background: transparent;
+      color: #FFFFFF;
+      font: inherit;
+      font-size: 1.75em;
+      text-decoration: underline;
+      cursor: pointer;
+    }
 
     .article-container article {
       color: #FFFFFF;
@@ -25,36 +41,49 @@
       padding: 30px;
       border-radius: 20px;
     }
-    
+
     /* Basically root styling but not really */
     body {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      min-height: 100vh;
+      text-align: center;
+      max-width: 75%;
+      margin: 0 auto;
       background-color: #333;
       font-family: "Open Sans", sans-serif;
-    }    
+    }
 
     .header {
       color: #FFFFFF;
-      margin-left: 20px;
-      margin-right: 20px;
     }
-    
+
     #blog-grid {
       display: grid;
-        "button button button";
       grid-template-columns: repeat(3,1fr);
       gap: 10px;
       padding: 5px;
     }
 
-    #blog-grid button {
+    #blog-grid div button {
       width: 100%;
-      padding: 5px; 
-    }
-      
-    button {
-      border-radius: 10px;
+      padding: 5px;
+      color: #FFF;
       background-color: #333;
+      border-radius: 10px 10px 0px 0px;
+      border: 2px solid grey;
+      box-shadow: 0 4px 6px rgb(0 0 0 / 0.8);
+    }
+
+    #blog-grid p {
+      padding: 10px;
+      background: #333;
       color: #FFFFFF;
+      border-radius: 0px 0px 10px 10px;
+      border: 2px solid grey;
+      box-shadow: 0 6px 16px rgb(0 0 0 / 0.8);
+      margin: 5px 0;
     }
 
     .background {
@@ -67,10 +96,12 @@
 
     .header a {
       color: #FFFFFF;
+      text-shadow: 0 6px 16px rgb(0 0 0 / 0.8);
     }
 
     .header a:visited {
       color: #FFFFFF;
+      text-shadow: 0 6px 16px rgb(0 0 0 / 0.8);
     }
 
     /* Tablet */
@@ -84,6 +115,8 @@
     @media (max-width: 600px) {
       body {
         margin: 0;
+        max-width: 100%;
+        margin: 0 auto;
       }
 
       .header {
@@ -129,8 +162,8 @@
 <body>
   <div class="header">
     <h1>My Name is Fox Jovic</h1>
-    <h3>Heres where I put my thoughts<h3>
-    <a href="https://github.com/fojoWork" alt="Github Profile" target="_blank">Github</a>
+    <h3>Heres where I put my thoughts</h3>
+    <a href="https://github.com/fojoWork" target="_blank">Github</a>
   </div>
 
   <div class="background">
