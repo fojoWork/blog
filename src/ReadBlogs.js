@@ -5,7 +5,7 @@ const blogGrid = document.getElementById("blog-grid");
   const RawJsonData = await FetchedJsonData.json();
   //RawJsonData is our full list of blogs - "Name": /path/to/blog
   
-  for (const [name, path] of Object.entries(RawJsonData)) {
+  for (const [name, path] of Object.entries(RawJsonData).reverse()) {
     // Declarations
     const output = document.createElement("div");
     const header = document.createElement("button");
