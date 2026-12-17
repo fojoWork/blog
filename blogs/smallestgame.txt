@@ -1,0 +1,5 @@
+I have made a game so small that it fits on a single SMS text. To put that in perspective, that is a game that is less than 200B's big. That is only 1600 bits. It is 5.8nm big, which means that if you can fit 107 million copies of this game on the surface of your pinky finger. It is TEENY. 
+
+It is a random number guessing game. It lets you type a number 1-9, and then it will score you on whether you win or lose using a random number generator.It resets every page refresh. You can run this game now, if you go to the bottom of this website on the home page and click to play it, it will boot up an in website version. You can also copy it and paste it in a browser to play it: data:text/html,<img src onerror="r=~~(Math.random()*9);prompt('0-9')==r?alert('W'):alert('L');">
+
+I watched a video on youtube about a guy who was doing this style of programming, called html golfing. He made 3 games that were around 168-197 charactersbig. Mine is only 97 characters.
