@@ -1,0 +1,3 @@
+I made a web crawler today. It works by scanning a page for links and then going through that link and then scanning that page. I was able to make it veryfast by having a worker system, where I have multiple threads(not really threads since pythons threading library actually limits you to 1, so its more like blocked off virtual cores), working at the same time scanning pages. I made it so that the workers leave notes on what they are working on and have worked on so other workers don't go and do what they already did. It took 5 seconds to full download and recreate an entire website of 30+ files. I should be able to improve performance by using the multithreading library which will allow me to use all 8 of my available threads.
+
+If anyone wants it hit me up
