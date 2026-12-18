@@ -166,16 +166,73 @@
       margin: 5px;
     }
 
-    hr { color: #FFFFFF; }
+    .background a {
+      color: inherit;
+    }
+
+    .header,
+    .header * {
+      color: #FFFFFF;
+    }
+
+    body.eyerape .header,
+    body.eyerape .header *,
+    body.eyerape .article-container h2,
+    body.eyerape footer a,
+    body.eyerape footer a:visited {
+      color: #111;
+    }
+
+        #theme {
+      background-color: #2b2b2b;
+      color: #FFFFFF;
+      font-family: inherit;
+      font-size: 0.95rem;
+      padding: 6px 12px;
+      margin-left: 6px;
+      border: 1px solid #555;
+      border-radius: 10px;
+      box-shadow: 0 4px 6px rgb(0 0 0 / 0.5);
+      cursor: pointer;
+    }
+
+    #theme:focus {
+      outline: none;
+      border-color: #FFFFFF;
+    }
+
+    #theme option {
+      background-color: #2b2b2b;
+      color: #FFFFFF;
+    }
+
+    body.eyerape #theme {
+      background-color: #f0f0f0;
+      color: #111;
+      border-color: #111;
+      box-shadow: 0 4px 6px rgb(0 0 0 / 0.15);
+    }
+
+    body.eyerape #theme option {
+      background-color: #FFFFFF;
+      color: #111;
+    }
 
   </style>
-
+  <script defer src="./src/ThemeSwitch.js"></script>
   <script defer src="./src/ReadBlogs.js"></script>
 </head>
 <body>
   <div class="header">
     <h1>My Name is Fox Jovic</h1>
     <h3>This is my blogging website</h3>
+    <label for="theme">Themes</label>
+    <select id="theme" name="theme">
+      <option value="salmon">Salmon</option>
+      <option value="yellow">Yellow</option>
+      <option value="normal">Normal</option>
+      <option value="eyerape">Eye Rape</option>
+    </select>
   </div>
 
   <div class="background">
