@@ -25,7 +25,7 @@ const blogGrid = document.getElementById("blog-grid");
     header.onclick = () => {
       document.body.replaceChildren(); // Clears entire html page
       NabBlog(name, text);
-      window.location.href("article")?.scrollIntoView();
+      window.location.href("button")?.scrollIntoView();
     }
 
     // Rendering
