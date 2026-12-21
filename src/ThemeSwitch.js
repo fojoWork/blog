@@ -11,7 +11,9 @@ function applyTheme(theme) {
 
   switch (theme) {
     case "salmon":
-      color = "salmon";
+      color = "#FFC0C0";
+      document.body.style.backgroundColor = "white";
+      document.body.style.color = "#111";
       break;
     case "yellow":
       color = "yellow";
@@ -29,7 +31,8 @@ function applyTheme(theme) {
       break;
   }
 
-  document.body.classList.toggle("eyerape", theme === "eyerape");
+  const isLightBg = theme === "eyerape" || theme === "salmon";
+  document.body.classList.toggle("light-bg", isLightBg);
 
   backgrounds.forEach((el) => {
     el.style.backgroundColor = color;
@@ -37,7 +40,7 @@ function applyTheme(theme) {
   });
 
   headers.forEach((el) => {
-    el.style.color = theme === "eyerape" ? "#111" : "#FFFFFF";
+    el.style.color = isLightBg ? "#111" : "#FFFFFF";
   });
 }
 
@@ -52,3 +55,4 @@ select.addEventListener("change", () => {
   localStorage.setItem(storageKey, select.value);
   applyTheme(select.value);
 });
+
